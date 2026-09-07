@@ -1,11 +1,11 @@
-# mfozmen plugins
+# devkit
 
-A Claude Code marketplace for my agents. Each plugin lives in its own repository —
-this repo is just the catalog.
+A Claude Code marketplace for the developer tools I build. Each plugin lives in its own
+repository — this repo is just the catalog.
 
 ```
-/plugin marketplace add mfozmen/claude-plugins
-/plugin install groomie@mfozmen
+/plugin marketplace add mfozmen/devkit
+/plugin install groomie@devkit
 ```
 
 | Plugin | What it does |

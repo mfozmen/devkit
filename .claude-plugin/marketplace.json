@@ -1,11 +1,11 @@
 {
-  "name": "mfozmen",
+  "name": "devkit",
   "owner": {
     "name": "Mehmet Fahri Özmen",
     "url": "https://github.com/mfozmen"
   },
   "metadata": {
-    "description": "AI agents for Claude Code, each maintained in its own repository.",
+    "description": "Developer tools for Claude Code, each maintained in its own repository.",
     "version": "1.0.0"
   },
   "plugins": [
