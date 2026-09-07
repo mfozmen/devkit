@@ -1,0 +1,34 @@
+{
+  "name": "mfozmen",
+  "owner": {
+    "name": "Mehmet Fahri Özmen",
+    "url": "https://github.com/mfozmen"
+  },
+  "metadata": {
+    "description": "AI agents for Claude Code, each maintained in its own repository.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "groomie",
+      "description": "Groom a messy single-feature idea — a Jira issue, Confluence page, URL, or file — into a clean epic / user-story / technical-task breakdown.",
+      "source": { "source": "github", "repo": "mfozmen/groomie" },
+      "category": "productivity",
+      "keywords": ["jira", "grooming", "backlog", "agile"]
+    },
+    {
+      "name": "archie",
+      "description": "Understand a legacy codebase by reading it — an evidence-backed, incrementally-growing system map: inventory, per-flow explanations, a rendered wiki, and staleness tracking.",
+      "source": { "source": "github", "repo": "mfozmen/archie" },
+      "category": "documentation",
+      "keywords": ["legacy", "documentation", "architecture"]
+    },
+    {
+      "name": "stepwise",
+      "description": "Teach a dense technical document to someone new to it — step by step, at the user's pace, accumulating into one persistent page.",
+      "source": { "source": "github", "repo": "mfozmen/stepwise" },
+      "category": "documentation",
+      "keywords": ["explanation", "onboarding", "teaching"]
+    }
+  ]
+}
