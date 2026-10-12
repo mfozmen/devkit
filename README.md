@@ -13,5 +13,6 @@ repository — this repo is just the catalog.
 | [groomie](https://github.com/mfozmen/groomie) | Groom a messy single-feature idea into an epic / user-story / technical-task breakdown |
 | [archie](https://github.com/mfozmen/archie) | Understand a legacy codebase by reading it — an evidence-backed, growing system map |
 | [stepwise](https://github.com/mfozmen/stepwise) | Explain a dense technical document to a newcomer, step by step, at their pace |
+| [commentie](https://github.com/mfozmen/commentie) | Keep code comments few, short and plain — rule, cleanup, warning-only critic, diff check script |
 
 Each is also installable on its own, e.g. `/plugin marketplace add mfozmen/archie`.

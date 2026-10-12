@@ -29,6 +29,13 @@
       "source": { "source": "github", "repo": "mfozmen/stepwise" },
       "category": "documentation",
       "keywords": ["explanation", "onboarding", "teaching"]
+    },
+    {
+      "name": "commentie",
+      "description": "Keep code comments few, short and plain — a writing rule that loads with your code, a cleanup pass, a cheap warning-only critic, and a stdlib script that flags narrative comments in a diff.",
+      "source": { "source": "github", "repo": "mfozmen/commentie" },
+      "category": "code-quality",
+      "keywords": ["comments", "code-quality", "review"]
     }
   ]
 }
