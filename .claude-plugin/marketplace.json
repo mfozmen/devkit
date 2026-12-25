@@ -36,6 +36,13 @@
       "source": { "source": "github", "repo": "mfozmen/commentie" },
       "category": "code-quality",
       "keywords": ["comments", "code-quality", "review"]
+    },
+    {
+      "name": "testsie",
+      "description": "Write tests that catch real bugs — unit, integration, e2e, architecture and more, each with its own command — prove unit tests with mutation testing, and review the tests you already have.",
+      "source": { "source": "github", "repo": "mfozmen/testsie" },
+      "category": "code-quality",
+      "keywords": ["testing", "mutation-testing", "coverage", "review"]
     }
   ]
 }

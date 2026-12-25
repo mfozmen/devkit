@@ -14,5 +14,6 @@ repository — this repo is just the catalog.
 | [archie](https://github.com/mfozmen/archie) | Understand a legacy codebase by reading it — an evidence-backed, growing system map |
 | [stepwise](https://github.com/mfozmen/stepwise) | Explain a dense technical document to a newcomer, step by step, at their pace |
 | [commentie](https://github.com/mfozmen/commentie) | Keep code comments few, short and plain — rule, cleanup, warning-only critic, diff check script |
+| [testsie](https://github.com/mfozmen/testsie) | Write tests that catch real bugs, prove them with mutation testing, review the ones you have |
 
 Each is also installable on its own, e.g. `/plugin marketplace add mfozmen/archie`.
