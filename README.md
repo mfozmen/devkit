@@ -15,5 +15,6 @@ repository — this repo is just the catalog.
 | [stepwise](https://github.com/mfozmen/stepwise) | Explain a dense technical document to a newcomer, step by step, at their pace |
 | [commentie](https://github.com/mfozmen/commentie) | Keep code comments few, short and plain — rule, cleanup, warning-only critic, diff check script |
 | [testsie](https://github.com/mfozmen/testsie) | Write tests that catch real bugs, prove them with mutation testing, review the ones you have |
+| [reviewie](https://github.com/mfozmen/reviewie) | Review a pull request from its link: explain it, run it, test its tests, post one review after your yes |
 
 Each is also installable on its own, e.g. `/plugin marketplace add mfozmen/archie`.

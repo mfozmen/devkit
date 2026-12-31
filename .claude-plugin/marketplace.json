@@ -43,6 +43,13 @@
       "source": { "source": "github", "repo": "mfozmen/testsie" },
       "category": "code-quality",
       "keywords": ["testing", "mutation-testing", "coverage", "review"]
+    },
+    {
+      "name": "reviewie",
+      "description": "Review a GitHub pull request from its link — explains it simply, runs it, judges every test, checks mutation testing and a local SonarQube, then posts one review after you say yes. Brings testsie and commentie with it.",
+      "source": { "source": "github", "repo": "mfozmen/reviewie" },
+      "category": "code-quality",
+      "keywords": ["code-review", "pull-request", "testing", "sonarqube"]
     }
   ]
 }
